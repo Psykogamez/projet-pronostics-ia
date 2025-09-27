@@ -1,0 +1,8 @@
+# Fichiers de cache et environnement
+.venv/
+__pycache__/
+
+# Données et Modèles (trop gros)
+*.csv
+*.json
+*.pkl
